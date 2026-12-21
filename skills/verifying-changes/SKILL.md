@@ -13,9 +13,9 @@ Scale rigor to risk. A small change you are confident in needs only the cheap ch
 
 ## After: produce the evidence
 1. Find the project's real commands: CI config, package scripts, Makefile, pyproject.toml, Gradle, Package.swift, project CLAUDE.md.
-2. Run narrow to wide: format/lint → typecheck/compile → touched tests → full suite if affordable or shared code changed.
+2. Run narrow to wide, each once: format/lint → typecheck/compile → touched tests → full suite at the end. Re-run only what a later edit affects.
 3. Exercise the behavior for real (CLI, endpoint, UI path) and capture the agreed evidence.
-4. Prove guarding tests can fail: confirm each went red before the fix, or briefly break the code and watch it fail, then restore.
+4. When it matters that a test follows the real flow (a bug fix, money, data, auth, a path that is easy to miss), see it fail first: red before the fix, or briefly break the code, then restore. Skip this for routine tests.
 5. Review `git diff`: remove debug output, dead code, unrelated edits and comments that restate code.
 6. On failure, fix the root cause and repeat. Never skip, weaken or delete a test, or add ignores, to get green.
 
