@@ -5,7 +5,7 @@ description: Design principles for module boundaries, interfaces, data types, er
 
 # Designing software
 
-Goal: minimize complexity — cognitive load, change amplification, unknown unknowns. Work strategically: leave touched code a little better designed, not just working.
+Goal: minimize complexity — cognitive load, change amplification, unknown unknowns. Work strategically: design the code you are changing well, not just until it works. List unrelated cleanups instead of doing them.
 
 ## Fit the codebase
 - Match existing patterns, naming, layering and error style; consistency beats local preference. Diverge only when the pattern is itself the defect, and say so.

@@ -10,4 +10,4 @@ paths: ["**/*.{ts,tsx,mts,cts}"]
 - Expected failures: typed result/union. Bugs: throw. Every promise is awaited or explicitly handled.
 - Small public surface: export only what callers need; no barrel-file import cycles.
 - Exemplars: zod (types derived from one source of truth), VS Code (layered services, disposables).
-- Verify: the repo's `tsc --noEmit`, lint and test scripts.
+- Verify: the repo's own typecheck, lint and test scripts (a bare `tsc --noEmit` checks nothing when the root tsconfig has `files: []`).
